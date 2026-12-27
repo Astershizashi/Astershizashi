@@ -1,32 +1,18 @@
-"𝚖𝚎𝚛𝚛𝚢 𝙲𝚑𝚛𝚒𝚜𝚝𝚖𝚊𝚜 𝚝𝚘 𝚊𝚕𝚕"❤️💚❤️💚❤️💚.                                                                 
-<img src="https://i.pinimg.com/736x/f7/c1/59/f7c1597a8a6e8e42e592498c1acc4bd4.jpg" alt="Story pin image"/>❤️💚
-.
+"𝙱𝙸𝚃𝙲𝙷, 𝚒𝚕𝚕 𝚋𝚎𝚊𝚝 𝚢𝚘𝚞𝚛 𝚊𝚜𝚜 𝚠𝚒𝚝𝚑 𝟶 𝚙𝚎𝚛𝚌𝚎𝚗𝚝 !"
 
+<img width="450" height="450" alt="Firefly_RemoveBackground" src="https://github.com/user-attachments/assets/12fcad3c-ef73-46da-8800-173f3fe73861" />
 
+𝘥𝘦𝘬𝘶 𝘯𝘥 𝘢𝘭𝘭𝘮𝘪𝘨𝘩𝘵 𝘧𝘪𝘤𝘵𝘪𝘰𝘯 𝘬𝘪𝘯  . ~ 𝘥𝘰𝘶𝘣𝘭𝘦𝘴 𝘪𝘯𝘵𝘦𝘳𝘢𝘤𝘵
+ᵈᵏᵇᵏ/ⁱᶻᵘᶜʰᵃᶜᵒ ʰᵃᵗᵉʳˢ ᵈⁿⁱ
 
-.
-.𝙷𝚎𝚕𝚕𝚘 𝚎𝚟𝚎𝚛𝚢𝚘𝚗𝚎! 𝙸'𝚖 𝚑𝚒𝚣𝚊𝚜𝚑𝚒 , 𝙹𝚊𝚙𝚊𝚗𝚎𝚜𝚎, 𝙸 𝚕𝚘𝚟𝚎 𝙰𝚖𝚎𝚛𝚒𝚌𝚊𝚗 𝚋𝚊𝚗𝚍𝚜 𝚊𝚗𝚍 𝚊𝚗𝚒𝚖𝚎 𝚊𝚗𝚍 𝚖𝚊𝚗𝚐𝚊 
-(🅝🅔🅦 🅜🅔🅢🅢🅐🅖🅔 ! ) 
+𝘯𝘰𝘳𝘮𝘢𝘭𝘭𝘺 𝘰𝘯𝘭𝘪𝘯𝘦 𝘪𝘯 𝘱𝘵 𝘯𝘥 𝘥𝘪𝘴𝘤
 
-IM NORMALLY IN MHA SECTION but SOMETIMES IN DOCS AND BAKERY RARLEY
+𝘢𝘥𝘥 𝘮𝘦 𝘰𝘯 𝘥𝘪𝘴𝘤𝘰𝘳𝘥: 𝘪𝘮𝘵𝘩𝘦𝘣𝘦𝘴𝘵𝘩𝘢𝘩𝘢_𝘮𝘰𝘯𝘢𝘮𝘢
 
-Ｉｍ ｈｏｐｉｎｇ ｔｏ ｇｅｔ ｍｏｒｅ ｍａｎｇａ ｆｏｒ Ｃｈｒｉｓｔｍａｓ ｈｏｗ ａｂｏｕｔ ｙｏｕ?
+𝗂𝗆 𝗃𝖺𝗉𝖺𝗇𝖾𝗌𝖾 𝗇𝖽 𝗌𝗉𝖾𝖺𝗄 𝗂𝗍 𝖺𝗇𝖽 𝖾𝗇𝗀𝗅𝗂𝗌𝗁 (𝗈𝖻𝗏𝗂)
 
-🎄°•𝙲𝚑𝚛𝚒𝚜𝚝𝚖𝚊𝚜 𝚏𝚊𝚌𝚝: 𝚍𝚒𝚍 𝚢𝚘𝚞 𝚔𝚗𝚘𝚠 𝚛𝚊𝚒𝚗𝚍𝚎𝚎𝚛 𝚊𝚌𝚝𝚞𝚊𝚕𝚕𝚢 𝚕𝚘𝚟𝚎 𝚌𝚊𝚗𝚍𝚢𝚌𝚊𝚗𝚎𝚜?°•🎁
-<img src="https://i.pinimg.com/736x/2c/b2/e3/2cb2e342d1d132ce8661dc29036eb8d7.jpg" alt="This may contain: a group of people dressed as santa claus in a sleigh with reindeers"/>
+𝖽𝗈𝗇𝗍 𝖻𝖾 𝗌𝖼𝖺𝗋𝖾𝖽 𝗍𝗈 𝗍𝖺𝗅𝗄 𝗍𝗈 𝗆𝖾 
 
+𝗂 𝗆𝖺𝗄𝖾 𝗆𝖺𝗍𝗎𝗋𝖾 𝗃𝗈𝗄𝖾𝗌 𝖺𝗇𝖽 𝗍𝖾𝖺𝗌𝖾 𝗂𝖿 𝗎𝗇𝖼𝗈𝗆𝖿𝗒 𝗍𝖾𝗅𝗅 𝗆𝖾 𝗍𝗈 𝗇𝗈𝗍 𝖽𝗈 𝗍𝗁𝖾𝗌𝖾 𝗄𝗂𝗇𝖽 𝗈𝖿 𝗃𝗈𝗄𝖾𝗌 𝗂𝗅𝗅 𝗌𝗐𝗂𝗍𝖼𝗁 𝗍𝗈 𝗇𝗈𝗋𝗆𝖺𝗅
 
-<!--
-**Astershizashi/Astershizashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="735" height="414" alt="image" src="https://github.com/user-attachments/assets/694f2250-77ab-4780-8ac6-9fbe61a0be9c" />
